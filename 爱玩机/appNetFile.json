@@ -504,8 +504,8 @@
   {
     "fileName": "magisk.xml.gz",
     "fileUrl": [
-      "https://cdn.jsdmirror.com/gh/yangbyyoung/SettingUtils@d9b6fe28d02433b2f9cf3d42094ac7ddad6dc286/%E7%88%B1%E7%8E%A9%E6%9C%BA/%E7%A6%BB%E7%BA%BF%E4%BB%93%E5%BA%93/magisk.xml.gz",
-      "https://cdn.jsdmirror.cn/gh/yangbyyoung/SettingUtils@d9b6fe28d02433b2f9cf3d42094ac7ddad6dc286/%E7%88%B1%E7%8E%A9%E6%9C%BA/%E7%A6%BB%E7%BA%BF%E4%BB%93%E5%BA%93/magisk.xml.gz",
+      "https://cdn.jsdmirror.com/gh/yangbyyoung/SettingUtils@b50e857f771c6526aa76d41c4315a1ffc737cb04/%E7%88%B1%E7%8E%A9%E6%9C%BA/%E7%A6%BB%E7%BA%BF%E4%BB%93%E5%BA%93/magisk.xml.gz",
+      "https://cdn.jsdmirror.cn/gh/yangbyyoung/SettingUtils@b50e857f771c6526aa76d41c4315a1ffc737cb04/%E7%88%B1%E7%8E%A9%E6%9C%BA/%E7%A6%BB%E7%BA%BF%E4%BB%93%E5%BA%93/magisk.xml.gz",
 
       "https://gitlab.com/yangbyyoung/SettingUtils/-/raw/master/%E7%88%B1%E7%8E%A9%E6%9C%BA/%E7%A6%BB%E7%BA%BF%E4%BB%93%E5%BA%93/magisk.xml.gz",
       "https://res.byyoung.top/down/NOAUMqTnACCx?fname=%E7%A6%BB%E7%BA%BF%E4%BB%93%E5%BA%93/magisk.xml.gz",
@@ -517,8 +517,8 @@
   {
     "fileName": "xposed.xml.gz",
     "fileUrl": [
-      "https://cdn.jsdmirror.com/gh/yangbyyoung/SettingUtils@d9b6fe28d02433b2f9cf3d42094ac7ddad6dc286/%E7%88%B1%E7%8E%A9%E6%9C%BA/%E7%A6%BB%E7%BA%BF%E4%BB%93%E5%BA%93/xposed.xml.gz",
-      "https://cdn.jsdmirror.cn/gh/yangbyyoung/SettingUtils@d9b6fe28d02433b2f9cf3d42094ac7ddad6dc286/%E7%88%B1%E7%8E%A9%E6%9C%BA/%E7%A6%BB%E7%BA%BF%E4%BB%93%E5%BA%93/xposed.xml.gz",
+      "https://cdn.jsdmirror.com/gh/yangbyyoung/SettingUtils@b50e857f771c6526aa76d41c4315a1ffc737cb04/%E7%88%B1%E7%8E%A9%E6%9C%BA/%E7%A6%BB%E7%BA%BF%E4%BB%93%E5%BA%93/xposed.xml.gz",
+      "https://cdn.jsdmirror.cn/gh/yangbyyoung/SettingUtils@b50e857f771c6526aa76d41c4315a1ffc737cb04/%E7%88%B1%E7%8E%A9%E6%9C%BA/%E7%A6%BB%E7%BA%BF%E4%BB%93%E5%BA%93/xposed.xml.gz",
 
       "https://gitlab.com/yangbyyoung/SettingUtils/-/raw/master/%E7%88%B1%E7%8E%A9%E6%9C%BA/%E7%A6%BB%E7%BA%BF%E4%BB%93%E5%BA%93/xposed.xml.gz",
       "https://res.byyoung.top/down/NOAUMqTnACCx?fname=%E7%A6%BB%E7%BA%BF%E4%BB%93%E5%BA%93/xposed.xml.gz",
